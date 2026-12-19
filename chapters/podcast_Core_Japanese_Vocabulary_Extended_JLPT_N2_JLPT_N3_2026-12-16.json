@@ -1,0 +1,414 @@
+{
+ "version": "1.2.0",
+ "title": "N3 Vocabulary — 2026-12-16",
+ "chapters": [
+  {
+   "startTime": 6.94,
+   "title": "騒ぎ"
+  },
+  {
+   "startTime": 22.62,
+   "title": "減る"
+  },
+  {
+   "startTime": 39.74,
+   "title": "主張"
+  },
+  {
+   "startTime": 56.5,
+   "title": "救う"
+  },
+  {
+   "startTime": 72.93,
+   "title": "歓迎"
+  },
+  {
+   "startTime": 90.24,
+   "title": "首都"
+  },
+  {
+   "startTime": 106.81,
+   "title": "黙る"
+  },
+  {
+   "startTime": 123.57,
+   "title": "親戚"
+  },
+  {
+   "startTime": 139.8,
+   "title": "行儀"
+  },
+  {
+   "startTime": 156.58,
+   "title": "批評"
+  },
+  {
+   "startTime": 173.46,
+   "title": "雇う"
+  },
+  {
+   "startTime": 190.25,
+   "title": "幼い"
+  },
+  {
+   "startTime": 206.22,
+   "title": "膝"
+  },
+  {
+   "startTime": 221.94,
+   "title": "就く"
+  },
+  {
+   "startTime": 241.73,
+   "title": "書物"
+  },
+  {
+   "startTime": 259.06,
+   "title": "委員"
+  },
+  {
+   "startTime": 274.74,
+   "title": "疑問"
+  },
+  {
+   "startTime": 291.31,
+   "title": "筆"
+  },
+  {
+   "startTime": 307.69,
+   "title": "鼠 (ねずみ)"
+  },
+  {
+   "startTime": 324.09,
+   "title": "維持"
+  },
+  {
+   "startTime": 340.42,
+   "title": "作物"
+  },
+  {
+   "startTime": 356.58,
+   "title": "一致"
+  },
+  {
+   "startTime": 374.1,
+   "title": "霧"
+  },
+  {
+   "startTime": 390.91,
+   "title": "人種"
+  },
+  {
+   "startTime": 408.42,
+   "title": "動かす"
+  },
+  {
+   "startTime": 425.9,
+   "title": "余裕"
+  },
+  {
+   "startTime": 441.86,
+   "title": "発行"
+  },
+  {
+   "startTime": 461.6,
+   "title": "等しい"
+  },
+  {
+   "startTime": 477.88,
+   "title": "慎重"
+  },
+  {
+   "startTime": 494.71,
+   "title": "高価"
+  },
+  {
+   "startTime": 511.16,
+   "title": "予測"
+  },
+  {
+   "startTime": 527.2,
+   "title": "時刻"
+  },
+  {
+   "startTime": 542.69,
+   "title": "扱う"
+  },
+  {
+   "startTime": 560.29,
+   "title": "貯金"
+  },
+  {
+   "startTime": 577.58,
+   "title": "互い"
+  },
+  {
+   "startTime": 596.02,
+   "title": "加減"
+  },
+  {
+   "startTime": 612.87,
+   "title": "博士"
+  },
+  {
+   "startTime": 629.56,
+   "title": "額"
+  },
+  {
+   "startTime": 644.95,
+   "title": "我慢"
+  },
+  {
+   "startTime": 661.04,
+   "title": "満足"
+  },
+  {
+   "startTime": 680.18,
+   "title": "順番"
+  },
+  {
+   "startTime": 696.86,
+   "title": "唯一"
+  },
+  {
+   "startTime": 712.78,
+   "title": "実現"
+  },
+  {
+   "startTime": 731.46,
+   "title": "消防"
+  },
+  {
+   "startTime": 751.03,
+   "title": "棒"
+  },
+  {
+   "startTime": 766.59,
+   "title": "誤解"
+  },
+  {
+   "startTime": 782.8,
+   "title": "解決"
+  },
+  {
+   "startTime": 799.49,
+   "title": "大戦"
+  },
+  {
+   "startTime": 816.75,
+   "title": "腰"
+  },
+  {
+   "startTime": 827.9,
+   "title": "画家"
+  },
+  {
+   "startTime": 844.63,
+   "title": "恩"
+  },
+  {
+   "startTime": 860.79,
+   "title": "計る"
+  },
+  {
+   "startTime": 877.89,
+   "title": "どんな"
+  },
+  {
+   "startTime": 894.67,
+   "title": "優れる"
+  },
+  {
+   "startTime": 912.97,
+   "title": "世間"
+  },
+  {
+   "startTime": 928.48,
+   "title": "要素"
+  },
+  {
+   "startTime": 944.66,
+   "title": "解く"
+  },
+  {
+   "startTime": 962.0,
+   "title": "人間"
+  },
+  {
+   "startTime": 984.57,
+   "title": "集まり"
+  },
+  {
+   "startTime": 1000.3,
+   "title": "莫大"
+  },
+  {
+   "startTime": 1016.7,
+   "title": "収入"
+  },
+  {
+   "startTime": 1032.83,
+   "title": "提案"
+  },
+  {
+   "startTime": 1049.86,
+   "title": "種類"
+  },
+  {
+   "startTime": 1070.36,
+   "title": "悲劇"
+  },
+  {
+   "startTime": 1086.66,
+   "title": "仕舞った (しまった)"
+  },
+  {
+   "startTime": 1102.3,
+   "title": "構成"
+  },
+  {
+   "startTime": 1120.66,
+   "title": "表面"
+  },
+  {
+   "startTime": 1137.33,
+   "title": "税金"
+  },
+  {
+   "startTime": 1153.56,
+   "title": "人類"
+  },
+  {
+   "startTime": 1170.37,
+   "title": "合図"
+  },
+  {
+   "startTime": 1186.41,
+   "title": "多少"
+  },
+  {
+   "startTime": 1202.14,
+   "title": "作曲"
+  },
+  {
+   "startTime": 1219.74,
+   "title": "偶 (たま)"
+  },
+  {
+   "startTime": 1237.94,
+   "title": "発見"
+  },
+  {
+   "startTime": 1253.98,
+   "title": "優秀"
+  },
+  {
+   "startTime": 1270.14,
+   "title": "学"
+  },
+  {
+   "startTime": 1287.45,
+   "title": "確認"
+  },
+  {
+   "startTime": 1303.99,
+   "title": "加わる"
+  },
+  {
+   "startTime": 1323.46,
+   "title": "飛行"
+  },
+  {
+   "startTime": 1341.11,
+   "title": "否定"
+  },
+  {
+   "startTime": 1359.82,
+   "title": "手段"
+  },
+  {
+   "startTime": 1376.41,
+   "title": "衣服"
+  },
+  {
+   "startTime": 1392.47,
+   "title": "避ける"
+  },
+  {
+   "startTime": 1413.48,
+   "title": "一時"
+  },
+  {
+   "startTime": 1430.5,
+   "title": "解ける"
+  },
+  {
+   "startTime": 1446.38,
+   "title": "関する"
+  },
+  {
+   "startTime": 1463.4,
+   "title": "報告"
+  },
+  {
+   "startTime": 1480.11,
+   "title": "支給"
+  },
+  {
+   "startTime": 1496.34,
+   "title": "愛情"
+  },
+  {
+   "startTime": 1513.42,
+   "title": "俳優"
+  },
+  {
+   "startTime": 1529.34,
+   "title": "税"
+  },
+  {
+   "startTime": 1545.09,
+   "title": "育つ"
+  },
+  {
+   "startTime": 1562.26,
+   "title": "住宅"
+  },
+  {
+   "startTime": 1579.04,
+   "title": "自慢"
+  },
+  {
+   "startTime": 1594.86,
+   "title": "適度"
+  },
+  {
+   "startTime": 1613.38,
+   "title": "冷静"
+  },
+  {
+   "startTime": 1629.85,
+   "title": "試す"
+  },
+  {
+   "startTime": 1647.59,
+   "title": "課"
+  },
+  {
+   "startTime": 1664.88,
+   "title": "梅"
+  },
+  {
+   "startTime": 1683.06,
+   "title": "症状"
+  },
+  {
+   "startTime": 1700.08,
+   "title": "素敵"
+  },
+  {
+   "startTime": 1716.5,
+   "title": "患者"
+  }
+ ]
+}

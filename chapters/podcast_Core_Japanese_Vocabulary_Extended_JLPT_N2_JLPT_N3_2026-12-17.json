@@ -1,0 +1,430 @@
+{
+ "version": "1.2.0",
+ "title": "N3 Vocabulary — 2026-12-17",
+ "chapters": [
+  {
+   "startTime": 6.97,
+   "title": "金額"
+  },
+  {
+   "startTime": 24.76,
+   "title": "減る"
+  },
+  {
+   "startTime": 41.88,
+   "title": "主張"
+  },
+  {
+   "startTime": 58.64,
+   "title": "歓迎"
+  },
+  {
+   "startTime": 75.95,
+   "title": "首都"
+  },
+  {
+   "startTime": 92.52,
+   "title": "平和"
+  },
+  {
+   "startTime": 108.22,
+   "title": "親戚"
+  },
+  {
+   "startTime": 124.46,
+   "title": "城"
+  },
+  {
+   "startTime": 140.9,
+   "title": "食糧"
+  },
+  {
+   "startTime": 159.1,
+   "title": "両替"
+  },
+  {
+   "startTime": 175.55,
+   "title": "雇う"
+  },
+  {
+   "startTime": 192.34,
+   "title": "競技"
+  },
+  {
+   "startTime": 208.47,
+   "title": "一生"
+  },
+  {
+   "startTime": 227.49,
+   "title": "有利"
+  },
+  {
+   "startTime": 244.08,
+   "title": "就く"
+  },
+  {
+   "startTime": 263.86,
+   "title": "批判"
+  },
+  {
+   "startTime": 280.36,
+   "title": "疑問"
+  },
+  {
+   "startTime": 296.93,
+   "title": "含む"
+  },
+  {
+   "startTime": 314.65,
+   "title": "平等"
+  },
+  {
+   "startTime": 332.51,
+   "title": "去る"
+  },
+  {
+   "startTime": 349.97,
+   "title": "犯罪"
+  },
+  {
+   "startTime": 366.3,
+   "title": "維持"
+  },
+  {
+   "startTime": 382.62,
+   "title": "桜"
+  },
+  {
+   "startTime": 403.01,
+   "title": "一層"
+  },
+  {
+   "startTime": 420.3,
+   "title": "霧"
+  },
+  {
+   "startTime": 437.1,
+   "title": "余裕"
+  },
+  {
+   "startTime": 453.07,
+   "title": "数"
+  },
+  {
+   "startTime": 468.8,
+   "title": "等しい"
+  },
+  {
+   "startTime": 485.08,
+   "title": "輝く"
+  },
+  {
+   "startTime": 501.46,
+   "title": "移動"
+  },
+  {
+   "startTime": 521.7,
+   "title": "服装"
+  },
+  {
+   "startTime": 537.5,
+   "title": "時刻"
+  },
+  {
+   "startTime": 552.98,
+   "title": "扱う"
+  },
+  {
+   "startTime": 570.58,
+   "title": "舌"
+  },
+  {
+   "startTime": 586.65,
+   "title": "加減"
+  },
+  {
+   "startTime": 603.5,
+   "title": "今に"
+  },
+  {
+   "startTime": 620.26,
+   "title": "姉妹"
+  },
+  {
+   "startTime": 636.11,
+   "title": "意思"
+  },
+  {
+   "startTime": 652.54,
+   "title": "実に"
+  },
+  {
+   "startTime": 668.12,
+   "title": "縄"
+  },
+  {
+   "startTime": 684.06,
+   "title": "値"
+  },
+  {
+   "startTime": 700.75,
+   "title": "発達"
+  },
+  {
+   "startTime": 717.08,
+   "title": "後 (のち)"
+  },
+  {
+   "startTime": 735.42,
+   "title": "支出"
+  },
+  {
+   "startTime": 752.42,
+   "title": "禁止"
+  },
+  {
+   "startTime": 768.37,
+   "title": "被害"
+  },
+  {
+   "startTime": 785.25,
+   "title": "解決"
+  },
+  {
+   "startTime": 801.94,
+   "title": "裸"
+  },
+  {
+   "startTime": 818.84,
+   "title": "化学"
+  },
+  {
+   "startTime": 834.9,
+   "title": "望む"
+  },
+  {
+   "startTime": 851.16,
+   "title": "最終"
+  },
+  {
+   "startTime": 866.84,
+   "title": "刺激"
+  },
+  {
+   "startTime": 884.25,
+   "title": "教師"
+  },
+  {
+   "startTime": 900.02,
+   "title": "毛布"
+  },
+  {
+   "startTime": 916.4,
+   "title": "贈る"
+  },
+  {
+   "startTime": 933.52,
+   "title": "要素"
+  },
+  {
+   "startTime": 949.7,
+   "title": "販売"
+  },
+  {
+   "startTime": 970.5,
+   "title": "解く"
+  },
+  {
+   "startTime": 987.83,
+   "title": "救助"
+  },
+  {
+   "startTime": 1004.09,
+   "title": "香り"
+  },
+  {
+   "startTime": 1020.44,
+   "title": "人間"
+  },
+  {
+   "startTime": 1043.01,
+   "title": "異常"
+  },
+  {
+   "startTime": 1059.34,
+   "title": "独立"
+  },
+  {
+   "startTime": 1076.34,
+   "title": "提案"
+  },
+  {
+   "startTime": 1093.36,
+   "title": "単なる"
+  },
+  {
+   "startTime": 1109.21,
+   "title": "様 (よう)"
+  },
+  {
+   "startTime": 1125.3,
+   "title": "構成"
+  },
+  {
+   "startTime": 1143.66,
+   "title": "注目"
+  },
+  {
+   "startTime": 1158.91,
+   "title": "何れ (いずれ)"
+  },
+  {
+   "startTime": 1177.3,
+   "title": "宿"
+  },
+  {
+   "startTime": 1194.21,
+   "title": "答案"
+  },
+  {
+   "startTime": 1212.77,
+   "title": "発見"
+  },
+  {
+   "startTime": 1228.81,
+   "title": "優秀"
+  },
+  {
+   "startTime": 1244.97,
+   "title": "我儘 (わがまま)"
+  },
+  {
+   "startTime": 1263.02,
+   "title": "玉"
+  },
+  {
+   "startTime": 1280.94,
+   "title": "加わる"
+  },
+  {
+   "startTime": 1300.41,
+   "title": "否定"
+  },
+  {
+   "startTime": 1319.11,
+   "title": "秒"
+  },
+  {
+   "startTime": 1336.11,
+   "title": "解ける"
+  },
+  {
+   "startTime": 1351.98,
+   "title": "成功"
+  },
+  {
+   "startTime": 1368.94,
+   "title": "報告"
+  },
+  {
+   "startTime": 1385.65,
+   "title": "支給"
+  },
+  {
+   "startTime": 1401.88,
+   "title": "俳優"
+  },
+  {
+   "startTime": 1417.8,
+   "title": "税"
+  },
+  {
+   "startTime": 1433.55,
+   "title": "住宅"
+  },
+  {
+   "startTime": 1450.34,
+   "title": "発表"
+  },
+  {
+   "startTime": 1467.26,
+   "title": "頂きます (いただきます)"
+  },
+  {
+   "startTime": 1480.5,
+   "title": "自慢"
+  },
+  {
+   "startTime": 1496.32,
+   "title": "試す"
+  },
+  {
+   "startTime": 1514.06,
+   "title": "梅"
+  },
+  {
+   "startTime": 1532.24,
+   "title": "症状"
+  },
+  {
+   "startTime": 1549.26,
+   "title": "素敵"
+  },
+  {
+   "startTime": 1565.69,
+   "title": "髪の毛 (髪の 毛)"
+  },
+  {
+   "startTime": 1582.18,
+   "title": "溺れる"
+  },
+  {
+   "startTime": 1602.09,
+   "title": "対する"
+  },
+  {
+   "startTime": 1621.13,
+   "title": "支える"
+  },
+  {
+   "startTime": 1638.92,
+   "title": "解釈"
+  },
+  {
+   "startTime": 1655.78,
+   "title": "鋭い"
+  },
+  {
+   "startTime": 1674.07,
+   "title": "同一"
+  },
+  {
+   "startTime": 1691.86,
+   "title": "法"
+  },
+  {
+   "startTime": 1709.08,
+   "title": "登山"
+  },
+  {
+   "startTime": 1725.7,
+   "title": "底"
+  },
+  {
+   "startTime": 1741.38,
+   "title": "明かり"
+  },
+  {
+   "startTime": 1756.91,
+   "title": "若しも (もしも)"
+  },
+  {
+   "startTime": 1775.64,
+   "title": "振る"
+  },
+  {
+   "startTime": 1793.26,
+   "title": "免許"
+  }
+ ]
+}

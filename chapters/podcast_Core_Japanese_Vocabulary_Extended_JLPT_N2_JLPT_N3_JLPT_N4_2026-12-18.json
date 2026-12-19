@@ -1,0 +1,366 @@
+{
+ "version": "1.2.0",
+ "title": "N4 Vocabulary — 2026-12-18",
+ "chapters": [
+  {
+   "startTime": 6.92,
+   "title": "経験"
+  },
+  {
+   "startTime": 22.89,
+   "title": "慣れる"
+  },
+  {
+   "startTime": 40.7,
+   "title": "嘘"
+  },
+  {
+   "startTime": 57.25,
+   "title": "貿易"
+  },
+  {
+   "startTime": 74.68,
+   "title": "真面目"
+  },
+  {
+   "startTime": 90.96,
+   "title": "課長"
+  },
+  {
+   "startTime": 107.79,
+   "title": "真ん中 (真ん 中)"
+  },
+  {
+   "startTime": 125.2,
+   "title": "そろそろ"
+  },
+  {
+   "startTime": 140.9,
+   "title": "些とも (ちっとも)"
+  },
+  {
+   "startTime": 158.0,
+   "title": "紹介"
+  },
+  {
+   "startTime": 175.05,
+   "title": "濡れる"
+  },
+  {
+   "startTime": 191.57,
+   "title": "すると"
+  },
+  {
+   "startTime": 211.14,
+   "title": "簡単"
+  },
+  {
+   "startTime": 227.58,
+   "title": "騒ぐ"
+  },
+  {
+   "startTime": 245.54,
+   "title": "下げる"
+  },
+  {
+   "startTime": 261.92,
+   "title": "盗む"
+  },
+  {
+   "startTime": 277.34,
+   "title": "嬉しい"
+  },
+  {
+   "startTime": 293.16,
+   "title": "揺れる"
+  },
+  {
+   "startTime": 309.18,
+   "title": "スーツケース"
+  },
+  {
+   "startTime": 325.74,
+   "title": "支度"
+  },
+  {
+   "startTime": 342.19,
+   "title": "積もり (つもり)"
+  },
+  {
+   "startTime": 361.71,
+   "title": "玩具 (おもちゃ)"
+  },
+  {
+   "startTime": 378.02,
+   "title": "倒れる"
+  },
+  {
+   "startTime": 394.7,
+   "title": "泊まる"
+  },
+  {
+   "startTime": 413.67,
+   "title": "屋上"
+  },
+  {
+   "startTime": 430.07,
+   "title": "飾る"
+  },
+  {
+   "startTime": 446.45,
+   "title": "偶に (たまに)"
+  },
+  {
+   "startTime": 462.58,
+   "title": "すっかり"
+  },
+  {
+   "startTime": 478.36,
+   "title": "計画"
+  },
+  {
+   "startTime": 495.07,
+   "title": "移る"
+  },
+  {
+   "startTime": 516.01,
+   "title": "塗る"
+  },
+  {
+   "startTime": 531.98,
+   "title": "講堂"
+  },
+  {
+   "startTime": 549.31,
+   "title": "裏"
+  },
+  {
+   "startTime": 565.81,
+   "title": "髭 (ひげ)"
+  },
+  {
+   "startTime": 582.64,
+   "title": "危険"
+  },
+  {
+   "startTime": 599.9,
+   "title": "注射"
+  },
+  {
+   "startTime": 616.45,
+   "title": "柔らかい"
+  },
+  {
+   "startTime": 632.46,
+   "title": "昔"
+  },
+  {
+   "startTime": 648.74,
+   "title": "都合"
+  },
+  {
+   "startTime": 665.0,
+   "title": "格好"
+  },
+  {
+   "startTime": 681.59,
+   "title": "深い"
+  },
+  {
+   "startTime": 697.27,
+   "title": "髪"
+  },
+  {
+   "startTime": 713.79,
+   "title": "壊す"
+  },
+  {
+   "startTime": 730.77,
+   "title": "棚"
+  },
+  {
+   "startTime": 747.74,
+   "title": "法律"
+  },
+  {
+   "startTime": 764.22,
+   "title": "十分"
+  },
+  {
+   "startTime": 781.79,
+   "title": "卒業"
+  },
+  {
+   "startTime": 800.3,
+   "title": "枝"
+  },
+  {
+   "startTime": 815.91,
+   "title": "湖"
+  },
+  {
+   "startTime": 831.59,
+   "title": "拾う"
+  },
+  {
+   "startTime": 849.38,
+   "title": "漬ける"
+  },
+  {
+   "startTime": 860.84,
+   "title": "止む"
+  },
+  {
+   "startTime": 876.95,
+   "title": "伺う"
+  },
+  {
+   "startTime": 895.32,
+   "title": "贈り物 (贈り 物)"
+  },
+  {
+   "startTime": 911.67,
+   "title": "故障"
+  },
+  {
+   "startTime": 927.52,
+   "title": "地震"
+  },
+  {
+   "startTime": 943.03,
+   "title": "世話"
+  },
+  {
+   "startTime": 960.49,
+   "title": "この間 (この 間)"
+  },
+  {
+   "startTime": 978.45,
+   "title": "鳴る"
+  },
+  {
+   "startTime": 994.27,
+   "title": "漫画"
+  },
+  {
+   "startTime": 1010.7,
+   "title": "戦争"
+  },
+  {
+   "startTime": 1026.9,
+   "title": "伝える"
+  },
+  {
+   "startTime": 1043.21,
+   "title": "訪ねる"
+  },
+  {
+   "startTime": 1059.7,
+   "title": "適当"
+  },
+  {
+   "startTime": 1077.54,
+   "title": "湯"
+  },
+  {
+   "startTime": 1092.94,
+   "title": "郊外"
+  },
+  {
+   "startTime": 1111.33,
+   "title": "放送"
+  },
+  {
+   "startTime": 1127.97,
+   "title": "辞典"
+  },
+  {
+   "startTime": 1145.64,
+   "title": "小説"
+  },
+  {
+   "startTime": 1161.63,
+   "title": "家内"
+  },
+  {
+   "startTime": 1178.87,
+   "title": "別れる"
+  },
+  {
+   "startTime": 1196.83,
+   "title": "規則"
+  },
+  {
+   "startTime": 1213.3,
+   "title": "水道"
+  },
+  {
+   "startTime": 1229.63,
+   "title": "競争"
+  },
+  {
+   "startTime": 1247.14,
+   "title": "景色"
+  },
+  {
+   "startTime": 1264.38,
+   "title": "鏡"
+  },
+  {
+   "startTime": 1279.94,
+   "title": "釣る"
+  },
+  {
+   "startTime": 1296.36,
+   "title": "旅館"
+  },
+  {
+   "startTime": 1312.95,
+   "title": "苛める (いじめる)"
+  },
+  {
+   "startTime": 1329.78,
+   "title": "季節"
+  },
+  {
+   "startTime": 1345.85,
+   "title": "尋ねる"
+  },
+  {
+   "startTime": 1363.28,
+   "title": "遠慮"
+  },
+  {
+   "startTime": 1379.92,
+   "title": "下宿"
+  },
+  {
+   "startTime": 1396.2,
+   "title": "喉"
+  },
+  {
+   "startTime": 1412.14,
+   "title": "寂しい"
+  },
+  {
+   "startTime": 1429.41,
+   "title": "引き出し (引き 出し)"
+  },
+  {
+   "startTime": 1445.23,
+   "title": "暮れる"
+  },
+  {
+   "startTime": 1461.15,
+   "title": "起こす"
+  },
+  {
+   "startTime": 1478.46,
+   "title": "乗り物 (乗り 物)"
+  },
+  {
+   "startTime": 1494.34,
+   "title": "絹"
+  }
+ ]
+}

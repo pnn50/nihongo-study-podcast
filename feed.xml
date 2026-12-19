@@ -1,0 +1,320 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0">
+  <channel>
+    <title>Japanese Study Podcast</title>
+    <link>https://pnn50.github.io/nihongo-study-podcast/</link>
+    <description>Daily Japanese vocabulary podcast generated from Anki due cards.</description>
+    <language>ja</language>
+    <ttl>1440</ttl>
+    <itunes:author>patrick</itunes:author>
+    <itunes:summary>Daily Japanese vocabulary podcast generated from Anki due cards.</itunes:summary>
+    <itunes:explicit>clean</itunes:explicit>
+    <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
+    <itunes:image href="https://pnn50.github.io/nihongo-study-podcast/artwork.jpg"/>
+    <item>
+      <title>NTV News — 2026-12-19</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 02:35:03 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-19.mp3" length="5426394" type="audio/mpeg"/>
+      <itunes:duration>00:13:23</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_NTV_News_2026-12-19.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-19</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 02:34:29 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-19.mp3" length="24430696" type="audio/mpeg"/>
+      <itunes:duration>01:04:05</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_FF7_2026-12-19.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-19</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 02:33:37 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-19.mp3" length="2872997" type="audio/mpeg"/>
+      <itunes:duration>00:08:19</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-19.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-19</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 02:32:11 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-19.mp3" length="5512502" type="audio/mpeg"/>
+      <itunes:duration>00:15:40</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-19.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-19</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-19</guid>
+      <pubDate>Sat, 19 Dec 2026 02:31:06 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-19.mp3" length="9145694" type="audio/mpeg"/>
+      <itunes:duration>00:26:03</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-19.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>NTV News — 2026-12-18</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 02:34:48 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-18.mp3" length="3921087" type="audio/mpeg"/>
+      <itunes:duration>00:09:26</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_NTV_News_2026-12-18.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-18</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 02:34:20 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-18.mp3" length="24451861" type="audio/mpeg"/>
+      <itunes:duration>01:04:07</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_FF7_2026-12-18.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-18</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 02:33:27 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-18.mp3" length="3507315" type="audio/mpeg"/>
+      <itunes:duration>00:10:10</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-18.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-18</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 02:32:13 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-18.mp3" length="8738639" type="audio/mpeg"/>
+      <itunes:duration>00:25:09</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-18.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-18</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 02:31:01 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-18.mp3" length="16542396" type="audio/mpeg"/>
+      <itunes:duration>00:47:09</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-18.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>NTV News — 2026-12-17</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 02:35:13 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-17.mp3" length="5796995" type="audio/mpeg"/>
+      <itunes:duration>00:13:56</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_NTV_News_2026-12-17.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-17</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 02:34:13 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-17.mp3" length="24501847" type="audio/mpeg"/>
+      <itunes:duration>01:04:09</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_FF7_2026-12-17.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-17</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 02:33:22 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-17.mp3" length="2166484" type="audio/mpeg"/>
+      <itunes:duration>00:06:12</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-17.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-17</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 02:32:38 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-17.mp3" length="3789815" type="audio/mpeg"/>
+      <itunes:duration>00:10:54</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-17.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-17</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 02:31:42 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-17.mp3" length="10576225" type="audio/mpeg"/>
+      <itunes:duration>00:30:07</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-17.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>NTV News — 2026-12-16</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 02:36:19 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-16.mp3" length="7088065" type="audio/mpeg"/>
+      <itunes:duration>00:16:46</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_NTV_News_2026-12-16.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-16</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 02:35:02 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-16.mp3" length="24488215" type="audio/mpeg"/>
+      <itunes:duration>01:04:07</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_FF7_2026-12-16.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-16</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 02:34:09 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-16.mp3" length="2210665" type="audio/mpeg"/>
+      <itunes:duration>00:06:28</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-16.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-16</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 02:33:11 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-16.mp3" length="5685288" type="audio/mpeg"/>
+      <itunes:duration>00:16:16</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-16.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-16</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-16</guid>
+      <pubDate>Wed, 16 Dec 2026 02:31:48 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-16.mp3" length="10109945" type="audio/mpeg"/>
+      <itunes:duration>00:28:51</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-16.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-15</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 19:16:42 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-15.mp3" length="24432469" type="audio/mpeg"/>
+      <itunes:duration>01:03:59</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_FF7_2026-12-15.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>NTV News — 2026-12-15</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 02:36:28 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-15.mp3" length="6436895" type="audio/mpeg"/>
+      <itunes:duration>00:15:18</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_NTV_News_2026-12-15.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-15</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 02:34:35 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-15.mp3" length="3852108" type="audio/mpeg"/>
+      <itunes:duration>00:11:00</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-15.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-15</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 02:33:03 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-15.mp3" length="5133700" type="audio/mpeg"/>
+      <itunes:duration>00:14:46</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-15.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-15</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 02:31:34 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-15.mp3" length="8887963" type="audio/mpeg"/>
+      <itunes:duration>00:25:15</itunes:duration>
+      <podcast:chapters url="https://pnn50.github.io/nihongo-study-podcast/chapters/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-15.json" type="application/json+chapters"/>
+    </item>
+    <item>
+      <title>NTV News — 2026-12-14</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 02:35:50 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-14.mp3" length="6861393" type="audio/mpeg"/>
+      <itunes:duration>00:16:30</itunes:duration>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-14</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 02:34:11 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-14.mp3" length="24344188" type="audio/mpeg"/>
+      <itunes:duration>01:03:46</itunes:duration>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-14</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 02:33:42 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-14.mp3" length="2024302" type="audio/mpeg"/>
+      <itunes:duration>00:05:56</itunes:duration>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-14</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 02:32:46 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-14.mp3" length="5554942" type="audio/mpeg"/>
+      <itunes:duration>00:16:04</itunes:duration>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-14</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 02:30:49 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-14.mp3" length="6963328" type="audio/mpeg"/>
+      <itunes:duration>00:19:58</itunes:duration>
+    </item>
+    <item>
+      <title>NTV News — 2026-12-13</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:20:30 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-13.mp3" length="5278350" type="audio/mpeg"/>
+      <itunes:duration>00:13:05</itunes:duration>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-13</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:20:26 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-13.mp3" length="24370479" type="audio/mpeg"/>
+      <itunes:duration>01:03:46</itunes:duration>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-13</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:20:04 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-13.mp3" length="1600033" type="audio/mpeg"/>
+      <itunes:duration>00:04:39</itunes:duration>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-13</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:20:02 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-13.mp3" length="5977686" type="audio/mpeg"/>
+      <itunes:duration>00:17:14</itunes:duration>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-13</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 07:19:57 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-13.mp3" length="11776483" type="audio/mpeg"/>
+      <itunes:duration>00:33:36</itunes:duration>
+    </item>
+    <item>
+      <title>NTV News — 2026-12-12</title>
+      <guid isPermaLink="false">podcast-NTV_News-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 15:48:01 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_NTV_News_2026-12-12.mp3" length="5827067" type="audio/mpeg"/>
+      <itunes:duration>00:13:50</itunes:duration>
+    </item>
+    <item>
+      <title>FF7 — 2026-12-12</title>
+      <guid isPermaLink="false">podcast-FF7-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 15:47:41 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_FF7_2026-12-12.mp3" length="24307493" type="audio/mpeg"/>
+      <itunes:duration>01:03:38</itunes:duration>
+    </item>
+    <item>
+      <title>N5 Vocabulary — 2026-12-12</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 15:41:04 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_JLPT_N5_2026-12-12.mp3" length="1620462" type="audio/mpeg"/>
+      <itunes:duration>00:04:41</itunes:duration>
+    </item>
+    <item>
+      <title>N4 Vocabulary — 2026-12-12</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 15:41:02 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_JLPT_N4_2026-12-12.mp3" length="6405085" type="audio/mpeg"/>
+      <itunes:duration>00:18:18</itunes:duration>
+    </item>
+    <item>
+      <title>N3 Vocabulary — 2026-12-12</title>
+      <guid isPermaLink="false">podcast-Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3-2026-12-12</guid>
+      <pubDate>Sat, 12 Dec 2026 15:39:10 -0800</pubDate>
+      <enclosure url="https://pnn50.github.io/nihongo-study-podcast/podcast_Core_Japanese_Vocabulary_Extended_JLPT_N2_JLPT_N3_2026-12-12.mp3" length="9816245" type="audio/mpeg"/>
+      <itunes:duration>00:27:58</itunes:duration>
+    </item>
+  </channel>
+</rss>
