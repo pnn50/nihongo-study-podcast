@@ -1,0 +1,806 @@
+{
+ "version": "1.2.0",
+ "title": "FF7 — 2027-01-02",
+ "chapters": [
+  {
+   "startTime": 6.25,
+   "title": "コマンド"
+  },
+  {
+   "startTime": 23.2,
+   "title": "ガード"
+  },
+  {
+   "startTime": 37.99,
+   "title": "カット"
+  },
+  {
+   "startTime": 55.4,
+   "title": "ショート"
+  },
+  {
+   "startTime": 71.82,
+   "title": "操作"
+  },
+  {
+   "startTime": 92.14,
+   "title": "キャラクター"
+  },
+  {
+   "startTime": 113.96,
+   "title": "チェンジ"
+  },
+  {
+   "startTime": 129.06,
+   "title": "パーティ"
+  },
+  {
+   "startTime": 150.14,
+   "title": "オン"
+  },
+  {
+   "startTime": 164.91,
+   "title": "ロック"
+  },
+  {
+   "startTime": 181.77,
+   "title": "たたかう"
+  },
+  {
+   "startTime": 205.08,
+   "title": "回避"
+  },
+  {
+   "startTime": 220.06,
+   "title": "バレット"
+  },
+  {
+   "startTime": 235.94,
+   "title": "獲得"
+  },
+  {
+   "startTime": 252.53,
+   "title": "スコープ"
+  },
+  {
+   "startTime": 267.2,
+   "title": "クラウド"
+  },
+  {
+   "startTime": 284.92,
+   "title": "警備"
+  },
+  {
+   "startTime": 301.3,
+   "title": "倒す"
+  },
+  {
+   "startTime": 322.41,
+   "title": "兵"
+  },
+  {
+   "startTime": 340.63,
+   "title": "ゲージ"
+  },
+  {
+   "startTime": 356.5,
+   "title": "ドライブ"
+  },
+  {
+   "startTime": 377.25,
+   "title": "モノ"
+  },
+  {
+   "startTime": 391.94,
+   "title": "敵"
+  },
+  {
+   "startTime": 411.97,
+   "title": "ぶっぱなす"
+  },
+  {
+   "startTime": 428.87,
+   "title": "ポーション"
+  },
+  {
+   "startTime": 445.03,
+   "title": "戦闘"
+  },
+  {
+   "startTime": 461.41,
+   "title": "魔"
+  },
+  {
+   "startTime": 483.24,
+   "title": "ファースト"
+  },
+  {
+   "startTime": 500.48,
+   "title": "イン"
+  },
+  {
+   "startTime": 521.65,
+   "title": "エネルギー"
+  },
+  {
+   "startTime": 539.88,
+   "title": "レイ"
+  },
+  {
+   "startTime": 559.73,
+   "title": "たまる"
+  },
+  {
+   "startTime": 576.83,
+   "title": "エナジー"
+  },
+  {
+   "startTime": 591.45,
+   "title": "戻る"
+  },
+  {
+   "startTime": 611.62,
+   "title": "小型"
+  },
+  {
+   "startTime": 628.62,
+   "title": "ダメージ"
+  },
+  {
+   "startTime": 645.21,
+   "title": "ミサイル"
+  },
+  {
+   "startTime": 660.84,
+   "title": "魔法"
+  },
+  {
+   "startTime": 676.18,
+   "title": "選ぶ"
+  },
+  {
+   "startTime": 691.98,
+   "title": "プレイ"
+  },
+  {
+   "startTime": 711.58,
+   "title": "バースト"
+  },
+  {
+   "startTime": 726.27,
+   "title": "使える"
+  },
+  {
+   "startTime": 744.57,
+   "title": "入手"
+  },
+  {
+   "startTime": 761.11,
+   "title": "レーザー"
+  },
+  {
+   "startTime": 779.53,
+   "title": "神"
+  },
+  {
+   "startTime": 801.93,
+   "title": "炉"
+  },
+  {
+   "startTime": 817.76,
+   "title": "強"
+  },
+  {
+   "startTime": 836.22,
+   "title": "羅"
+  },
+  {
+   "startTime": 857.83,
+   "title": "与える"
+  },
+  {
+   "startTime": 881.24,
+   "title": "機関"
+  },
+  {
+   "startTime": 900.9,
+   "title": "サンダー"
+  },
+  {
+   "startTime": 915.26,
+   "title": "アイテム"
+  },
+  {
+   "startTime": 937.52,
+   "title": "バリア"
+  },
+  {
+   "startTime": 958.43,
+   "title": "エーテル"
+  },
+  {
+   "startTime": 972.79,
+   "title": "コア"
+  },
+  {
+   "startTime": 988.68,
+   "title": "とき"
+  },
+  {
+   "startTime": 1009.87,
+   "title": "ファイア"
+  },
+  {
+   "startTime": 1024.23,
+   "title": "尾"
+  },
+  {
+   "startTime": 1043.72,
+   "title": "属性"
+  },
+  {
+   "startTime": 1063.56,
+   "title": "重点"
+  },
+  {
+   "startTime": 1082.31,
+   "title": "警戒"
+  },
+  {
+   "startTime": 1098.52,
+   "title": "フェニックス"
+  },
+  {
+   "startTime": 1119.09,
+   "title": "スコーピオン"
+  },
+  {
+   "startTime": 1133.81,
+   "title": "番"
+  },
+  {
+   "startTime": 1151.44,
+   "title": "かわす"
+  },
+  {
+   "startTime": 1174.2,
+   "title": "ケア"
+  },
+  {
+   "startTime": 1189.88,
+   "title": "仲間"
+  },
+  {
+   "startTime": 1208.49,
+   "title": "狙う"
+  },
+  {
+   "startTime": 1229.69,
+   "title": "ハウンド"
+  },
+  {
+   "startTime": 1244.19,
+   "title": "減る"
+  },
+  {
+   "startTime": 1263.45,
+   "title": "イオン"
+  },
+  {
+   "startTime": 1278.26,
+   "title": "拘束"
+  },
+  {
+   "startTime": 1294.21,
+   "title": "切替"
+  },
+  {
+   "startTime": 1310.34,
+   "title": "移動"
+  },
+  {
+   "startTime": 1330.58,
+   "title": "セーブ"
+  },
+  {
+   "startTime": 1348.74,
+   "title": "まま"
+  },
+  {
+   "startTime": 1374.21,
+   "title": "剣"
+  },
+  {
+   "startTime": 1392.29,
+   "title": "雷"
+  },
+  {
+   "startTime": 1411.52,
+   "title": "呪"
+  },
+  {
+   "startTime": 1428.5,
+   "title": "必中"
+  },
+  {
+   "startTime": 1446.6,
+   "title": "作戦"
+  },
+  {
+   "startTime": 1464.64,
+   "title": "隙"
+  },
+  {
+   "startTime": 1484.05,
+   "title": "押す"
+  },
+  {
+   "startTime": 1504.46,
+   "title": "メイン"
+  },
+  {
+   "startTime": 1523.69,
+   "title": "メニュー"
+  },
+  {
+   "startTime": 1542.13,
+   "title": "成功"
+  },
+  {
+   "startTime": 1559.08,
+   "title": "電源"
+  },
+  {
+   "startTime": 1578.27,
+   "title": "特徴"
+  },
+  {
+   "startTime": 1595.44,
+   "title": "ギー"
+  },
+  {
+   "startTime": 1610.01,
+   "title": "不能"
+  },
+  {
+   "startTime": 1630.88,
+   "title": "基本"
+  },
+  {
+   "startTime": 1649.96,
+   "title": "解除"
+  },
+  {
+   "startTime": 1668.26,
+   "title": "兵器"
+  },
+  {
+   "startTime": 1684.55,
+   "title": "進む"
+  },
+  {
+   "startTime": 1704.36,
+   "title": "さすが"
+  },
+  {
+   "startTime": 1725.92,
+   "title": "脱出"
+  },
+  {
+   "startTime": 1741.12,
+   "title": "特定"
+  },
+  {
+   "startTime": 1761.02,
+   "title": "固有"
+  },
+  {
+   "startTime": 1778.07,
+   "title": "切り替える"
+  },
+  {
+   "startTime": 1795.05,
+   "title": "けっこう"
+  },
+  {
+   "startTime": 1817.9,
+   "title": "へばる"
+  },
+  {
+   "startTime": 1834.33,
+   "title": "性質"
+  },
+  {
+   "startTime": 1858.43,
+   "title": "増加"
+  },
+  {
+   "startTime": 1882.22,
+   "title": "量"
+  },
+  {
+   "startTime": 1913.74,
+   "title": "変わる"
+  },
+  {
+   "startTime": 1942.26,
+   "title": "法"
+  },
+  {
+   "startTime": 1959.48,
+   "title": "技"
+  },
+  {
+   "startTime": 1976.96,
+   "title": "凶"
+  },
+  {
+   "startTime": 1994.03,
+   "title": "破壊"
+  },
+  {
+   "startTime": 2011.75,
+   "title": "合流"
+  },
+  {
+   "startTime": 2032.83,
+   "title": "バック"
+  },
+  {
+   "startTime": 2052.71,
+   "title": "名前"
+  },
+  {
+   "startTime": 2072.18,
+   "title": "未来"
+  },
+  {
+   "startTime": 2094.34,
+   "title": "分派"
+  },
+  {
+   "startTime": 2116.66,
+   "title": "気"
+  },
+  {
+   "startTime": 2139.37,
+   "title": "吸い上げる"
+  },
+  {
+   "startTime": 2165.09,
+   "title": "血"
+  },
+  {
+   "startTime": 2187.92,
+   "title": "体"
+  },
+  {
+   "startTime": 2206.03,
+   "title": "悲鳴"
+  },
+  {
+   "startTime": 2222.44,
+   "title": "聞こえる"
+  },
+  {
+   "startTime": 2241.28,
+   "title": "距離"
+  },
+  {
+   "startTime": 2257.11,
+   "title": "度"
+  },
+  {
+   "startTime": 2277.65,
+   "title": "爆破"
+  },
+  {
+   "startTime": 2295.18,
+   "title": "普通"
+  },
+  {
+   "startTime": 2315.78,
+   "title": "撃つ"
+  },
+  {
+   "startTime": 2332.82,
+   "title": "マシン"
+  },
+  {
+   "startTime": 2347.18,
+   "title": "ガン"
+  },
+  {
+   "startTime": 2361.54,
+   "title": "中"
+  },
+  {
+   "startTime": 2381.3,
+   "title": "探す"
+  },
+  {
+   "startTime": 2411.31,
+   "title": "戦う"
+  },
+  {
+   "startTime": 2443.02,
+   "title": "電磁"
+  },
+  {
+   "startTime": 2457.91,
+   "title": "サソリ"
+  },
+  {
+   "startTime": 2474.94,
+   "title": "自己"
+  },
+  {
+   "startTime": 2490.02,
+   "title": "修復"
+  },
+  {
+   "startTime": 2505.84,
+   "title": "たまり"
+  },
+  {
+   "startTime": 2529.7,
+   "title": "あり"
+  },
+  {
+   "startTime": 2550.93,
+   "title": "待つ"
+  },
+  {
+   "startTime": 2574.15,
+   "title": "扉"
+  },
+  {
+   "startTime": 2594.87,
+   "title": "声"
+  },
+  {
+   "startTime": 2616.41,
+   "title": "集中"
+  },
+  {
+   "startTime": 2641.05,
+   "title": "聞く"
+  },
+  {
+   "startTime": 2662.15,
+   "title": "助ける"
+  },
+  {
+   "startTime": 2686.79,
+   "title": "現在"
+  },
+  {
+   "startTime": 2704.18,
+   "title": "少し"
+  },
+  {
+   "startTime": 2723.47,
+   "title": "ガンガン"
+  },
+  {
+   "startTime": 2747.43,
+   "title": "休み"
+  },
+  {
+   "startTime": 2771.37,
+   "title": "秒"
+  },
+  {
+   "startTime": 2789.0,
+   "title": "連射"
+  },
+  {
+   "startTime": 2804.4,
+   "title": "バッチリ"
+  },
+  {
+   "startTime": 2823.07,
+   "title": "調子"
+  },
+  {
+   "startTime": 2841.91,
+   "title": "防御"
+  },
+  {
+   "startTime": 2858.11,
+   "title": "仕上げ"
+  },
+  {
+   "startTime": 2873.23,
+   "title": "セット"
+  },
+  {
+   "startTime": 2890.38,
+   "title": "問題"
+  },
+  {
+   "startTime": 2911.22,
+   "title": "攻める"
+  },
+  {
+   "startTime": 2926.43,
+   "title": "放つ"
+  },
+  {
+   "startTime": 2954.04,
+   "title": "レベル"
+  },
+  {
+   "startTime": 2975.34,
+   "title": "経過"
+  },
+  {
+   "startTime": 2996.97,
+   "title": "あと"
+  },
+  {
+   "startTime": 3013.68,
+   "title": "ゲーム"
+  },
+  {
+   "startTime": 3030.25,
+   "title": "話しかける"
+  },
+  {
+   "startTime": 3051.28,
+   "title": "ポイント"
+  },
+  {
+   "startTime": 3069.0,
+   "title": "ただ"
+  },
+  {
+   "startTime": 3087.78,
+   "title": "金"
+  },
+  {
+   "startTime": 3102.81,
+   "title": "ひとり"
+  },
+  {
+   "startTime": 3121.78,
+   "title": "あせる"
+  },
+  {
+   "startTime": 3142.35,
+   "title": "ハイデッカー"
+  },
+  {
+   "startTime": 3158.59,
+   "title": "はず"
+  },
+  {
+   "startTime": 3178.49,
+   "title": "効率"
+  },
+  {
+   "startTime": 3194.89,
+   "title": "すぐ"
+  },
+  {
+   "startTime": 3216.04,
+   "title": "サーチ"
+  },
+  {
+   "startTime": 3230.74,
+   "title": "必要"
+  },
+  {
+   "startTime": 3248.75,
+   "title": "弱点"
+  },
+  {
+   "startTime": 3266.49,
+   "title": "ディル"
+  },
+  {
+   "startTime": 3281.71,
+   "title": "グレネード"
+  },
+  {
+   "startTime": 3296.17,
+   "title": "ボム"
+  },
+  {
+   "startTime": 3310.63,
+   "title": "右脚"
+  },
+  {
+   "startTime": 3325.59,
+   "title": "左脚"
+  },
+  {
+   "startTime": 3340.5,
+   "title": "部位"
+  },
+  {
+   "startTime": 3357.86,
+   "title": "早い"
+  },
+  {
+   "startTime": 3378.75,
+   "title": "キャリア"
+  },
+  {
+   "startTime": 3399.64,
+   "title": "捨てる"
+  },
+  {
+   "startTime": 3421.03,
+   "title": "武装"
+  },
+  {
+   "startTime": 3439.21,
+   "title": "プロフェッショナル"
+  },
+  {
+   "startTime": 3457.19,
+   "title": "参加"
+  },
+  {
+   "startTime": 3476.29,
+   "title": "不可欠"
+  },
+  {
+   "startTime": 3494.9,
+   "title": "勝手"
+  },
+  {
+   "startTime": 3520.2,
+   "title": "仕事"
+  },
+  {
+   "startTime": 3540.1,
+   "title": "他人"
+  },
+  {
+   "startTime": 3564.56,
+   "title": "気持ち"
+  },
+  {
+   "startTime": 3589.14,
+   "title": "番犬"
+  },
+  {
+   "startTime": 3606.91,
+   "title": "ブリッジ"
+  },
+  {
+   "startTime": 3626.64,
+   "title": "案内"
+  },
+  {
+   "startTime": 3652.46,
+   "title": "教える"
+  },
+  {
+   "startTime": 3674.83,
+   "title": "スタンプ"
+  },
+  {
+   "startTime": 3698.76,
+   "title": "拒否"
+  },
+  {
+   "startTime": 3721.34,
+   "title": "意味"
+  },
+  {
+   "startTime": 3743.8,
+   "title": "もともと"
+  },
+  {
+   "startTime": 3760.26,
+   "title": "抜き"
+  },
+  {
+   "startTime": 3778.42,
+   "title": "立てる"
+  }
+ ]
+}

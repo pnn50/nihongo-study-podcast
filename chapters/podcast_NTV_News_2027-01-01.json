@@ -1,0 +1,286 @@
+{
+ "version": "1.2.0",
+ "title": "NTV News — 2027-01-01",
+ "chapters": [
+  {
+   "startTime": 6.25,
+   "title": "配信"
+  },
+  {
+   "startTime": 26.46,
+   "title": "市"
+  },
+  {
+   "startTime": 45.16,
+   "title": "女児"
+  },
+  {
+   "startTime": 62.76,
+   "title": "大統領"
+  },
+  {
+   "startTime": 80.6,
+   "title": "執行"
+  },
+  {
+   "startTime": 102.05,
+   "title": "製造"
+  },
+  {
+   "startTime": 132.42,
+   "title": "王子"
+  },
+  {
+   "startTime": 149.8,
+   "title": "トランプ"
+  },
+  {
+   "startTime": 169.3,
+   "title": "軽"
+  },
+  {
+   "startTime": 195.73,
+   "title": "対象"
+  },
+  {
+   "startTime": 218.99,
+   "title": "解禁"
+  },
+  {
+   "startTime": 244.46,
+   "title": "標準"
+  },
+  {
+   "startTime": 264.27,
+   "title": "停滞"
+  },
+  {
+   "startTime": 281.97,
+   "title": "払拭"
+  },
+  {
+   "startTime": 300.9,
+   "title": "軍"
+  },
+  {
+   "startTime": 323.53,
+   "title": "無償"
+  },
+  {
+   "startTime": 345.28,
+   "title": "対応"
+  },
+  {
+   "startTime": 368.54,
+   "title": "付着"
+  },
+  {
+   "startTime": 386.98,
+   "title": "対処"
+  },
+  {
+   "startTime": 403.91,
+   "title": "公"
+  },
+  {
+   "startTime": 421.99,
+   "title": "築"
+  },
+  {
+   "startTime": 441.34,
+   "title": "位置"
+  },
+  {
+   "startTime": 461.8,
+   "title": "市長"
+  },
+  {
+   "startTime": 476.42,
+   "title": "英"
+  },
+  {
+   "startTime": 492.61,
+   "title": "下回る"
+  },
+  {
+   "startTime": 518.17,
+   "title": "経営"
+  },
+  {
+   "startTime": 539.62,
+   "title": "合理的"
+  },
+  {
+   "startTime": 561.3,
+   "title": "形成"
+  },
+  {
+   "startTime": 585.22,
+   "title": "示す"
+  },
+  {
+   "startTime": 613.06,
+   "title": "侵入"
+  },
+  {
+   "startTime": 629.15,
+   "title": "毅然"
+  },
+  {
+   "startTime": 647.66,
+   "title": "態度"
+  },
+  {
+   "startTime": 669.99,
+   "title": "知事"
+  },
+  {
+   "startTime": 686.24,
+   "title": "規模"
+  },
+  {
+   "startTime": 706.19,
+   "title": "上旬"
+  },
+  {
+   "startTime": 723.38,
+   "title": "公務"
+  },
+  {
+   "startTime": 743.46,
+   "title": "らい"
+  },
+  {
+   "startTime": 764.14,
+   "title": "不祥"
+  },
+  {
+   "startTime": 785.17,
+   "title": "辞任"
+  },
+  {
+   "startTime": 805.62,
+   "title": "生"
+  },
+  {
+   "startTime": 824.01,
+   "title": "上がる"
+  },
+  {
+   "startTime": 847.04,
+   "title": "強制"
+  },
+  {
+   "startTime": 862.35,
+   "title": "警察"
+  },
+  {
+   "startTime": 882.14,
+   "title": "訪れる"
+  },
+  {
+   "startTime": 909.36,
+   "title": "撮影"
+  },
+  {
+   "startTime": 926.54,
+   "title": "透明"
+  },
+  {
+   "startTime": 946.25,
+   "title": "抑止"
+  },
+  {
+   "startTime": 963.61,
+   "title": "しれる"
+  },
+  {
+   "startTime": 986.9,
+   "title": "権利"
+  },
+  {
+   "startTime": 1002.98,
+   "title": "保険"
+  },
+  {
+   "startTime": 1018.38,
+   "title": "乗車"
+  },
+  {
+   "startTime": 1036.91,
+   "title": "防止"
+  },
+  {
+   "startTime": 1064.76,
+   "title": "状態"
+  },
+  {
+   "startTime": 1087.18,
+   "title": "実施"
+  },
+  {
+   "startTime": 1119.35,
+   "title": "日頃"
+  },
+  {
+   "startTime": 1139.02,
+   "title": "方法"
+  },
+  {
+   "startTime": 1157.67,
+   "title": "ソニック"
+  },
+  {
+   "startTime": 1172.99,
+   "title": "迷惑"
+  },
+  {
+   "startTime": 1193.93,
+   "title": "多大"
+  },
+  {
+   "startTime": 1211.91,
+   "title": "心配"
+  },
+  {
+   "startTime": 1228.46,
+   "title": "心"
+  },
+  {
+   "startTime": 1247.14,
+   "title": "経済"
+  },
+  {
+   "startTime": 1269.35,
+   "title": "血行"
+  },
+  {
+   "startTime": 1288.03,
+   "title": "促進"
+  },
+  {
+   "startTime": 1307.58,
+   "title": "噴射"
+  },
+  {
+   "startTime": 1327.91,
+   "title": "気泡"
+  },
+  {
+   "startTime": 1348.7,
+   "title": "マッサージ"
+  },
+  {
+   "startTime": 1368.08,
+   "title": "揉む"
+  },
+  {
+   "startTime": 1390.98,
+   "title": "オデーサ"
+  },
+  {
+   "startTime": 1405.02,
+   "title": "総省"
+  }
+ ]
+}

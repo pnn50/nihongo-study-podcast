@@ -1,0 +1,806 @@
+{
+ "version": "1.2.0",
+ "title": "N3 Vocabulary — 2026-12-31",
+ "chapters": [
+  {
+   "startTime": 7.02,
+   "title": "主張"
+  },
+  {
+   "startTime": 23.78,
+   "title": "救う"
+  },
+  {
+   "startTime": 40.2,
+   "title": "黙る"
+  },
+  {
+   "startTime": 56.96,
+   "title": "親戚"
+  },
+  {
+   "startTime": 73.19,
+   "title": "城"
+  },
+  {
+   "startTime": 89.64,
+   "title": "行儀"
+  },
+  {
+   "startTime": 106.42,
+   "title": "批評"
+  },
+  {
+   "startTime": 123.3,
+   "title": "雇う"
+  },
+  {
+   "startTime": 140.09,
+   "title": "競技"
+  },
+  {
+   "startTime": 156.22,
+   "title": "就く"
+  },
+  {
+   "startTime": 176.01,
+   "title": "委員"
+  },
+  {
+   "startTime": 191.69,
+   "title": "平等"
+  },
+  {
+   "startTime": 209.55,
+   "title": "維持"
+  },
+  {
+   "startTime": 225.88,
+   "title": "作物"
+  },
+  {
+   "startTime": 242.04,
+   "title": "一致"
+  },
+  {
+   "startTime": 259.57,
+   "title": "一層"
+  },
+  {
+   "startTime": 276.86,
+   "title": "霧"
+  },
+  {
+   "startTime": 293.66,
+   "title": "余裕"
+  },
+  {
+   "startTime": 309.63,
+   "title": "発行"
+  },
+  {
+   "startTime": 329.37,
+   "title": "出"
+  },
+  {
+   "startTime": 345.0,
+   "title": "等しい"
+  },
+  {
+   "startTime": 361.28,
+   "title": "慎重"
+  },
+  {
+   "startTime": 378.11,
+   "title": "時刻"
+  },
+  {
+   "startTime": 393.6,
+   "title": "扱う"
+  },
+  {
+   "startTime": 411.2,
+   "title": "加減"
+  },
+  {
+   "startTime": 428.06,
+   "title": "満足"
+  },
+  {
+   "startTime": 447.19,
+   "title": "縄"
+  },
+  {
+   "startTime": 463.14,
+   "title": "実現"
+  },
+  {
+   "startTime": 481.82,
+   "title": "調子"
+  },
+  {
+   "startTime": 499.22,
+   "title": "発達"
+  },
+  {
+   "startTime": 515.55,
+   "title": "製品"
+  },
+  {
+   "startTime": 532.48,
+   "title": "覚悟"
+  },
+  {
+   "startTime": 550.78,
+   "title": "腰"
+  },
+  {
+   "startTime": 561.92,
+   "title": "籠 (かご)"
+  },
+  {
+   "startTime": 579.35,
+   "title": "恩"
+  },
+  {
+   "startTime": 595.51,
+   "title": "文明"
+  },
+  {
+   "startTime": 612.9,
+   "title": "望む"
+  },
+  {
+   "startTime": 629.15,
+   "title": "最終"
+  },
+  {
+   "startTime": 644.83,
+   "title": "分析"
+  },
+  {
+   "startTime": 662.96,
+   "title": "教師"
+  },
+  {
+   "startTime": 678.74,
+   "title": "毛布"
+  },
+  {
+   "startTime": 695.11,
+   "title": "優れる"
+  },
+  {
+   "startTime": 713.41,
+   "title": "贈る"
+  },
+  {
+   "startTime": 730.53,
+   "title": "要素"
+  },
+  {
+   "startTime": 746.71,
+   "title": "救助"
+  },
+  {
+   "startTime": 762.97,
+   "title": "本人"
+  },
+  {
+   "startTime": 781.22,
+   "title": "人間"
+  },
+  {
+   "startTime": 803.78,
+   "title": "異常"
+  },
+  {
+   "startTime": 820.11,
+   "title": "収入"
+  },
+  {
+   "startTime": 836.25,
+   "title": "泡"
+  },
+  {
+   "startTime": 851.86,
+   "title": "構成"
+  },
+  {
+   "startTime": 870.22,
+   "title": "中心"
+  },
+  {
+   "startTime": 886.84,
+   "title": "注目"
+  },
+  {
+   "startTime": 902.09,
+   "title": "差"
+  },
+  {
+   "startTime": 918.63,
+   "title": "組"
+  },
+  {
+   "startTime": 934.55,
+   "title": "陸"
+  },
+  {
+   "startTime": 950.69,
+   "title": "掲示"
+  },
+  {
+   "startTime": 967.52,
+   "title": "評判"
+  },
+  {
+   "startTime": 984.86,
+   "title": "企業"
+  },
+  {
+   "startTime": 1004.69,
+   "title": "期待"
+  },
+  {
+   "startTime": 1022.22,
+   "title": "合計"
+  },
+  {
+   "startTime": 1038.83,
+   "title": "提出"
+  },
+  {
+   "startTime": 1060.87,
+   "title": "無駄"
+  },
+  {
+   "startTime": 1076.74,
+   "title": "迎え"
+  },
+  {
+   "startTime": 1094.13,
+   "title": "常識"
+  },
+  {
+   "startTime": 1110.77,
+   "title": "縁"
+  },
+  {
+   "startTime": 1127.14,
+   "title": "手術"
+  },
+  {
+   "startTime": 1143.26,
+   "title": "現れ"
+  },
+  {
+   "startTime": 1154.95,
+   "title": "鍋"
+  },
+  {
+   "startTime": 1170.32,
+   "title": "成長"
+  },
+  {
+   "startTime": 1187.3,
+   "title": "数える"
+  },
+  {
+   "startTime": 1203.48,
+   "title": "用いる"
+  },
+  {
+   "startTime": 1219.71,
+   "title": "柄"
+  },
+  {
+   "startTime": 1235.9,
+   "title": "著者"
+  },
+  {
+   "startTime": 1253.18,
+   "title": "次第"
+  },
+  {
+   "startTime": 1270.21,
+   "title": "稼ぐ"
+  },
+  {
+   "startTime": 1288.65,
+   "title": "グランド"
+  },
+  {
+   "startTime": 1299.58,
+   "title": "贅沢"
+  },
+  {
+   "startTime": 1319.0,
+   "title": "句"
+  },
+  {
+   "startTime": 1337.15,
+   "title": "何時でも (いつでも)"
+  },
+  {
+   "startTime": 1353.94,
+   "title": "組合"
+  },
+  {
+   "startTime": 1371.34,
+   "title": "日常"
+  },
+  {
+   "startTime": 1388.03,
+   "title": "劣る"
+  },
+  {
+   "startTime": 1406.54,
+   "title": "貸し"
+  },
+  {
+   "startTime": 1422.42,
+   "title": "発見"
+  },
+  {
+   "startTime": 1438.46,
+   "title": "否定"
+  },
+  {
+   "startTime": 1457.16,
+   "title": "手段"
+  },
+  {
+   "startTime": 1473.75,
+   "title": "避ける"
+  },
+  {
+   "startTime": 1494.76,
+   "title": "支給"
+  },
+  {
+   "startTime": 1510.99,
+   "title": "住宅"
+  },
+  {
+   "startTime": 1527.78,
+   "title": "試す"
+  },
+  {
+   "startTime": 1545.52,
+   "title": "症状"
+  },
+  {
+   "startTime": 1562.54,
+   "title": "素敵"
+  },
+  {
+   "startTime": 1578.97,
+   "title": "患者"
+  },
+  {
+   "startTime": 1595.37,
+   "title": "信頼"
+  },
+  {
+   "startTime": 1611.77,
+   "title": "溺れる"
+  },
+  {
+   "startTime": 1631.67,
+   "title": "解釈"
+  },
+  {
+   "startTime": 1648.53,
+   "title": "面倒"
+  },
+  {
+   "startTime": 1665.46,
+   "title": "同一"
+  },
+  {
+   "startTime": 1683.25,
+   "title": "登山"
+  },
+  {
+   "startTime": 1699.86,
+   "title": "底"
+  },
+  {
+   "startTime": 1715.54,
+   "title": "振る"
+  },
+  {
+   "startTime": 1733.17,
+   "title": "免許"
+  },
+  {
+   "startTime": 1748.85,
+   "title": "保存"
+  },
+  {
+   "startTime": 1766.76,
+   "title": "伸びる"
+  },
+  {
+   "startTime": 1782.75,
+   "title": "知識"
+  },
+  {
+   "startTime": 1799.56,
+   "title": "援助"
+  },
+  {
+   "startTime": 1817.26,
+   "title": "喋る (しゃべる)"
+  },
+  {
+   "startTime": 1834.26,
+   "title": "銃"
+  },
+  {
+   "startTime": 1851.02,
+   "title": "正直"
+  },
+  {
+   "startTime": 1872.34,
+   "title": "礼儀"
+  },
+  {
+   "startTime": 1889.62,
+   "title": "或る (ある)"
+  },
+  {
+   "startTime": 1905.35,
+   "title": "轢く (ひく)"
+  },
+  {
+   "startTime": 1922.62,
+   "title": "謎"
+  },
+  {
+   "startTime": 1938.75,
+   "title": "損"
+  },
+  {
+   "startTime": 1955.18,
+   "title": "滞在"
+  },
+  {
+   "startTime": 1971.38,
+   "title": "収穫"
+  },
+  {
+   "startTime": 1987.95,
+   "title": "自身"
+  },
+  {
+   "startTime": 2004.78,
+   "title": "沈む"
+  },
+  {
+   "startTime": 2021.95,
+   "title": "交換"
+  },
+  {
+   "startTime": 2038.86,
+   "title": "欠陥"
+  },
+  {
+   "startTime": 2055.54,
+   "title": "代金"
+  },
+  {
+   "startTime": 2072.33,
+   "title": "友"
+  },
+  {
+   "startTime": 2088.63,
+   "title": "付き合い (付き 合い)"
+  },
+  {
+   "startTime": 2105.66,
+   "title": "叱る (しかる)"
+  },
+  {
+   "startTime": 2121.1,
+   "title": "見解"
+  },
+  {
+   "startTime": 2138.26,
+   "title": "訴える"
+  },
+  {
+   "startTime": 2156.92,
+   "title": "混雑"
+  },
+  {
+   "startTime": 2173.46,
+   "title": "材料"
+  },
+  {
+   "startTime": 2193.25,
+   "title": "建設"
+  },
+  {
+   "startTime": 2210.73,
+   "title": "延期"
+  },
+  {
+   "startTime": 2228.11,
+   "title": "害"
+  },
+  {
+   "startTime": 2243.84,
+   "title": "絵画"
+  },
+  {
+   "startTime": 2259.98,
+   "title": "飽きる"
+  },
+  {
+   "startTime": 2276.71,
+   "title": "住民"
+  },
+  {
+   "startTime": 2296.42,
+   "title": "観察"
+  },
+  {
+   "startTime": 2312.85,
+   "title": "破る"
+  },
+  {
+   "startTime": 2328.38,
+   "title": "広告"
+  },
+  {
+   "startTime": 2345.34,
+   "title": "手間"
+  },
+  {
+   "startTime": 2361.9,
+   "title": "癖"
+  },
+  {
+   "startTime": 2379.14,
+   "title": "欠席"
+  },
+  {
+   "startTime": 2397.27,
+   "title": "防ぐ"
+  },
+  {
+   "startTime": 2414.32,
+   "title": "中央"
+  },
+  {
+   "startTime": 2430.96,
+   "title": "其れとも (それとも)"
+  },
+  {
+   "startTime": 2448.78,
+   "title": "訓練"
+  },
+  {
+   "startTime": 2465.1,
+   "title": "酸素"
+  },
+  {
+   "startTime": 2480.52,
+   "title": "違反"
+  },
+  {
+   "startTime": 2499.94,
+   "title": "結論"
+  },
+  {
+   "startTime": 2518.94,
+   "title": "密"
+  },
+  {
+   "startTime": 2535.31,
+   "title": "罰する"
+  },
+  {
+   "startTime": 2552.62,
+   "title": "居眠り"
+  },
+  {
+   "startTime": 2570.39,
+   "title": "完成"
+  },
+  {
+   "startTime": 2587.37,
+   "title": "抜ける"
+  },
+  {
+   "startTime": 2603.43,
+   "title": "株"
+  },
+  {
+   "startTime": 2620.1,
+   "title": "不平"
+  },
+  {
+   "startTime": 2636.93,
+   "title": "信仰"
+  },
+  {
+   "startTime": 2653.66,
+   "title": "ざっと"
+  },
+  {
+   "startTime": 2670.59,
+   "title": "評価"
+  },
+  {
+   "startTime": 2687.88,
+   "title": "幅"
+  },
+  {
+   "startTime": 2703.56,
+   "title": "ベルト"
+  },
+  {
+   "startTime": 2720.49,
+   "title": "可"
+  },
+  {
+   "startTime": 2737.18,
+   "title": "沖"
+  },
+  {
+   "startTime": 2753.55,
+   "title": "表情"
+  },
+  {
+   "startTime": 2771.61,
+   "title": "嗽 (うがい)"
+  },
+  {
+   "startTime": 2789.71,
+   "title": "追う"
+  },
+  {
+   "startTime": 2805.9,
+   "title": "節"
+  },
+  {
+   "startTime": 2823.02,
+   "title": "出会う"
+  },
+  {
+   "startTime": 2840.14,
+   "title": "演説"
+  },
+  {
+   "startTime": 2856.39,
+   "title": "適用"
+  },
+  {
+   "startTime": 2875.14,
+   "title": "替える"
+  },
+  {
+   "startTime": 2893.63,
+   "title": "凡ゆる (あらゆる)"
+  },
+  {
+   "startTime": 2912.19,
+   "title": "不図 (ふと)"
+  },
+  {
+   "startTime": 2929.1,
+   "title": "今後"
+  },
+  {
+   "startTime": 2945.35,
+   "title": "苦労"
+  },
+  {
+   "startTime": 2961.34,
+   "title": "囲む"
+  },
+  {
+   "startTime": 2978.15,
+   "title": "次々"
+  },
+  {
+   "startTime": 2994.77,
+   "title": "傾向"
+  },
+  {
+   "startTime": 3012.06,
+   "title": "過去"
+  },
+  {
+   "startTime": 3030.69,
+   "title": "通信"
+  },
+  {
+   "startTime": 3047.78,
+   "title": "そっくり"
+  },
+  {
+   "startTime": 3063.82,
+   "title": "開始"
+  },
+  {
+   "startTime": 3079.7,
+   "title": "存在"
+  },
+  {
+   "startTime": 3095.81,
+   "title": "偉大"
+  },
+  {
+   "startTime": 3111.9,
+   "title": "克服"
+  },
+  {
+   "startTime": 3131.68,
+   "title": "成績"
+  },
+  {
+   "startTime": 3147.79,
+   "title": "芝居"
+  },
+  {
+   "startTime": 3162.94,
+   "title": "脇"
+  },
+  {
+   "startTime": 3180.93,
+   "title": "器用"
+  },
+  {
+   "startTime": 3196.82,
+   "title": "穀物"
+  },
+  {
+   "startTime": 3216.56,
+   "title": "書斎"
+  },
+  {
+   "startTime": 3232.72,
+   "title": "叩く"
+  },
+  {
+   "startTime": 3249.89,
+   "title": "不利"
+  },
+  {
+   "startTime": 3266.72,
+   "title": "至る"
+  },
+  {
+   "startTime": 3286.36,
+   "title": "商品"
+  },
+  {
+   "startTime": 3305.71,
+   "title": "実施"
+  },
+  {
+   "startTime": 3337.88,
+   "title": "予期"
+  },
+  {
+   "startTime": 3355.89,
+   "title": "大使"
+  },
+  {
+   "startTime": 3371.78,
+   "title": "僅か (わずか)"
+  },
+  {
+   "startTime": 3388.02,
+   "title": "議会"
+  },
+  {
+   "startTime": 3404.15,
+   "title": "交際"
+  }
+ ]
+}

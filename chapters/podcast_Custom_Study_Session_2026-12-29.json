@@ -1,0 +1,398 @@
+{
+ "version": "1.2.0",
+ "title": "Custom Study Session — 2026-12-29",
+ "chapters": [
+  {
+   "startTime": 6.82,
+   "title": "批評"
+  },
+  {
+   "startTime": 23.7,
+   "title": "競技"
+  },
+  {
+   "startTime": 39.84,
+   "title": "維持"
+  },
+  {
+   "startTime": 56.17,
+   "title": "余裕"
+  },
+  {
+   "startTime": 72.14,
+   "title": "時刻"
+  },
+  {
+   "startTime": 87.62,
+   "title": "加減"
+  },
+  {
+   "startTime": 104.48,
+   "title": "教師"
+  },
+  {
+   "startTime": 120.26,
+   "title": "要素"
+  },
+  {
+   "startTime": 136.44,
+   "title": "企業"
+  },
+  {
+   "startTime": 156.27,
+   "title": "合計"
+  },
+  {
+   "startTime": 172.89,
+   "title": "提出"
+  },
+  {
+   "startTime": 194.93,
+   "title": "常識"
+  },
+  {
+   "startTime": 211.57,
+   "title": "鍋"
+  },
+  {
+   "startTime": 226.94,
+   "title": "成長"
+  },
+  {
+   "startTime": 243.91,
+   "title": "著者"
+  },
+  {
+   "startTime": 261.2,
+   "title": "次第"
+  },
+  {
+   "startTime": 278.22,
+   "title": "稼ぐ"
+  },
+  {
+   "startTime": 296.66,
+   "title": "組合"
+  },
+  {
+   "startTime": 314.07,
+   "title": "発見"
+  },
+  {
+   "startTime": 330.11,
+   "title": "否定"
+  },
+  {
+   "startTime": 348.82,
+   "title": "住宅"
+  },
+  {
+   "startTime": 365.6,
+   "title": "信頼"
+  },
+  {
+   "startTime": 382.0,
+   "title": "解釈"
+  },
+  {
+   "startTime": 398.86,
+   "title": "振る"
+  },
+  {
+   "startTime": 416.48,
+   "title": "保存"
+  },
+  {
+   "startTime": 434.39,
+   "title": "援助"
+  },
+  {
+   "startTime": 452.09,
+   "title": "謎"
+  },
+  {
+   "startTime": 468.22,
+   "title": "収穫"
+  },
+  {
+   "startTime": 484.79,
+   "title": "沈む"
+  },
+  {
+   "startTime": 501.96,
+   "title": "代金"
+  },
+  {
+   "startTime": 518.74,
+   "title": "叱る (しかる)"
+  },
+  {
+   "startTime": 534.18,
+   "title": "見解"
+  },
+  {
+   "startTime": 551.35,
+   "title": "覆う"
+  },
+  {
+   "startTime": 567.3,
+   "title": "材料"
+  },
+  {
+   "startTime": 587.08,
+   "title": "延期"
+  },
+  {
+   "startTime": 604.46,
+   "title": "観察"
+  },
+  {
+   "startTime": 620.89,
+   "title": "広告"
+  },
+  {
+   "startTime": 637.84,
+   "title": "癖"
+  },
+  {
+   "startTime": 655.08,
+   "title": "其れとも (それとも)"
+  },
+  {
+   "startTime": 672.9,
+   "title": "酸素"
+  },
+  {
+   "startTime": 688.31,
+   "title": "違反"
+  },
+  {
+   "startTime": 707.74,
+   "title": "結論"
+  },
+  {
+   "startTime": 726.73,
+   "title": "完成"
+  },
+  {
+   "startTime": 743.7,
+   "title": "ざっと"
+  },
+  {
+   "startTime": 760.63,
+   "title": "幅"
+  },
+  {
+   "startTime": 776.31,
+   "title": "可"
+  },
+  {
+   "startTime": 793.0,
+   "title": "表情"
+  },
+  {
+   "startTime": 811.06,
+   "title": "事情"
+  },
+  {
+   "startTime": 828.94,
+   "title": "出会う"
+  },
+  {
+   "startTime": 846.06,
+   "title": "演説"
+  },
+  {
+   "startTime": 862.32,
+   "title": "今後"
+  },
+  {
+   "startTime": 878.58,
+   "title": "苦労"
+  },
+  {
+   "startTime": 894.57,
+   "title": "囲む"
+  },
+  {
+   "startTime": 911.38,
+   "title": "次々"
+  },
+  {
+   "startTime": 927.99,
+   "title": "傾向"
+  },
+  {
+   "startTime": 945.28,
+   "title": "過去"
+  },
+  {
+   "startTime": 963.91,
+   "title": "通信"
+  },
+  {
+   "startTime": 981.01,
+   "title": "そっくり"
+  },
+  {
+   "startTime": 997.05,
+   "title": "存在"
+  },
+  {
+   "startTime": 1013.16,
+   "title": "偉大"
+  },
+  {
+   "startTime": 1029.25,
+   "title": "克服"
+  },
+  {
+   "startTime": 1049.03,
+   "title": "成績"
+  },
+  {
+   "startTime": 1065.14,
+   "title": "芝居"
+  },
+  {
+   "startTime": 1080.3,
+   "title": "脇"
+  },
+  {
+   "startTime": 1098.28,
+   "title": "器用"
+  },
+  {
+   "startTime": 1114.18,
+   "title": "穀物"
+  },
+  {
+   "startTime": 1133.91,
+   "title": "書斎"
+  },
+  {
+   "startTime": 1150.07,
+   "title": "叩く"
+  },
+  {
+   "startTime": 1167.24,
+   "title": "年月"
+  },
+  {
+   "startTime": 1185.44,
+   "title": "至る"
+  },
+  {
+   "startTime": 1205.08,
+   "title": "商品"
+  },
+  {
+   "startTime": 1224.43,
+   "title": "予期"
+  },
+  {
+   "startTime": 1242.44,
+   "title": "大使"
+  },
+  {
+   "startTime": 1258.34,
+   "title": "支店"
+  },
+  {
+   "startTime": 1276.18,
+   "title": "僅か (わずか)"
+  },
+  {
+   "startTime": 1292.41,
+   "title": "議会"
+  },
+  {
+   "startTime": 1308.54,
+   "title": "交際"
+  },
+  {
+   "startTime": 1325.3,
+   "title": "その内 (そのうち)"
+  },
+  {
+   "startTime": 1343.12,
+   "title": "完全"
+  },
+  {
+   "startTime": 1358.27,
+   "title": "物音"
+  },
+  {
+   "startTime": 1374.12,
+   "title": "誇り"
+  },
+  {
+   "startTime": 1391.02,
+   "title": "吠える"
+  },
+  {
+   "startTime": 1406.8,
+   "title": "際"
+  },
+  {
+   "startTime": 1424.09,
+   "title": "体育"
+  },
+  {
+   "startTime": 1440.8,
+   "title": "海外"
+  },
+  {
+   "startTime": 1457.25,
+   "title": "一種"
+  },
+  {
+   "startTime": 1474.13,
+   "title": "到頭 (とうとう)"
+  },
+  {
+   "startTime": 1490.5,
+   "title": "折る"
+  },
+  {
+   "startTime": 1506.4,
+   "title": "翻訳"
+  },
+  {
+   "startTime": 1522.73,
+   "title": "痩せる"
+  },
+  {
+   "startTime": 1539.01,
+   "title": "割れる"
+  },
+  {
+   "startTime": 1554.78,
+   "title": "産業"
+  },
+  {
+   "startTime": 1570.1,
+   "title": "素晴らしい"
+  },
+  {
+   "startTime": 1586.5,
+   "title": "隅"
+  },
+  {
+   "startTime": 1602.06,
+   "title": "尋ねる"
+  },
+  {
+   "startTime": 1619.5,
+   "title": "褒める"
+  },
+  {
+   "startTime": 1636.4,
+   "title": "住所"
+  },
+  {
+   "startTime": 1655.18,
+   "title": "財布"
+  }
+ ]
+}
